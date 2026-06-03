@@ -1,6 +1,5 @@
 # 🤖 Predictive Modeling Using Machine Learning
 
-> **Internship Task 2** | Due: 15 Jun 2026  
 > Skills: Supervised Learning · Model Evaluation · Confusion Matrix · ROC Curve · Feature Importance
 
 ---
@@ -118,4 +117,4 @@ python main.py
 
 ## 👤 Author
 
-**[Your Name]** | Learning Intern | June 2026
+**Marib**
